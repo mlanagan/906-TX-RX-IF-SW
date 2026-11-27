@@ -1,15 +1,14 @@
-# 906 MHz TX/RX IF Switch
+# 906 TX/RX IF Switch
 
-A KiCad project for a transmit/receive IF switching board intended for use in a 906 MHz amateur radio transverter system.
+A KiCad project for a transmit/receive IF switching board intended for use in a 906 microwave amateur radio transverter system.
 
 ## Overview
 
-This board provides switching and routing of IF signals between the transceiver and microwave transverter chain. The design is intended for amateur radio experimentation in the 902–928 MHz band and forms part of a larger transverter system.
+This board provides switching and routing of IF signals between the transceiver and microwave transverter chain. The design is intended for amateur radio experimentation in the microwave amateur radio bands and forms part of a transverter system.
 
 ## Features
 
 - RF transmit/receive switching
-- 50 Ω signal path design
 - PCB designed in KiCad
 - Suitable for integration into amateur radio transverter projects
 
@@ -37,9 +36,10 @@ Manufacturing outputs can be generated directly from KiCad using:
 
 This project is released under the CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S).
 
-## Author
+## Authors
 
-Michael Lanagan (VK4MWL)
+PCB by Michael Lanagan (VK4MWL)
+Circuit design from Stefan VK4CSD and Ash VK4ASH
 
 ## Revision History
 
