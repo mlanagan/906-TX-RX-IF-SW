@@ -38,8 +38,8 @@ This project is released under the CERN Open Hardware Licence Version 2 - Strong
 
 ## Authors
 
-PCB by Michael Lanagan (VK4MWL)
-Circuit design from Stefan VK4CSD and Ash VK4ASH
+PCB by Michael Lanagan VK4MWL
+Circuit design by Stefan VK4CSD and Ash VK4ASH
 
 ## Revision History
 
