@@ -1765,7 +1765,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1815,7 +1815,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2012,172 +2012,6 @@
 				)
 			)
 			(symbol "D_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:D_Zener"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -4973,8 +4807,8 @@
 		)
 	)
 	(rectangle
-		(start 133.35 73.66)
-		(end 146.05 86.36)
+		(start 123.19 73.66)
+		(end 135.89 86.36)
 		(stroke
 			(width 0)
 			(type dash)
@@ -5035,6 +4869,12 @@
 		(uuid "ea100bfc-6136-4543-b639-55d1d1290e6f")
 	)
 	(junction
+		(at 68.58 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01633aa5-ab8f-4ce0-9de1-0fc8fee74c24")
+	)
+	(junction
 		(at 39.37 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5053,13 +4893,7 @@
 		(uuid "39de2d29-79c8-44e4-bfb0-7c4709c84d29")
 	)
 	(junction
-		(at 78.74 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c0e7167-9a1b-4cc4-a71d-333a38db1342")
-	)
-	(junction
-		(at 114.3 48.26)
+		(at 104.14 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d1cfbd6-0d54-4cd2-b2b4-93294f9abc9d")
@@ -5083,7 +4917,7 @@
 		(uuid "458d577e-e40c-4993-bc00-0bf5da06e4ae")
 	)
 	(junction
-		(at 114.3 67.31)
+		(at 104.14 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45f841d5-5dd4-4b55-b0f0-872a97574d06")
@@ -5113,13 +4947,7 @@
 		(uuid "6460c630-a3b8-47d9-a26c-212dd093f445")
 	)
 	(junction
-		(at 68.58 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6769d654-8717-45b4-ae4f-9fc41f0eebd3")
-	)
-	(junction
-		(at 93.98 60.96)
+		(at 83.82 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77bedfee-16cf-4f8c-abe6-496149767867")
@@ -5256,7 +5084,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 72.39) (xy 134.62 78.74)
+			(xy 124.46 72.39) (xy 124.46 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5266,7 +5094,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 81.28) (xy 86.36 81.28)
+			(xy 68.58 81.28) (xy 76.2 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5276,23 +5104,13 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 60.96) (xy 93.98 58.42)
+			(xy 83.82 60.96) (xy 83.82 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0a7e6a0f-a1c1-41e5-a7ed-5560da6bbd9c")
-	)
-	(wire
-		(pts
-			(xy 66.04 81.28) (xy 68.58 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ce6426f-b636-4913-949f-7e809c63bfd6")
 	)
 	(wire
 		(pts
@@ -5306,7 +5124,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 55.88) (xy 114.3 48.26)
+			(xy 104.14 55.88) (xy 104.14 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5436,6 +5254,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 60.96) (xy 83.82 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2614fcf0-5b80-48cd-ba48-515e3f89fddd")
+	)
+	(wire
+		(pts
 			(xy 148.59 182.88) (xy 146.05 182.88)
 		)
 		(stroke
@@ -5496,7 +5324,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 76.2) (xy 114.3 78.74)
+			(xy 104.14 76.2) (xy 104.14 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5513,16 +5341,6 @@
 			(type default)
 		)
 		(uuid "33ded201-c311-41bd-82bf-f57934ff1762")
-	)
-	(wire
-		(pts
-			(xy 62.23 60.96) (xy 64.77 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "342b3fe2-6512-4e90-9baf-40d8e1a39ca5")
 	)
 	(wire
 		(pts
@@ -5546,7 +5364,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 60.96) (xy 93.98 60.96)
+			(xy 86.36 60.96) (xy 83.82 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5596,7 +5414,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 78.74) (xy 137.16 78.74)
+			(xy 124.46 78.74) (xy 127 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5636,17 +5454,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 81.28) (xy 68.58 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "510db0c1-4809-4e31-b6b6-ad61a18a7103")
-	)
-	(wire
-		(pts
-			(xy 78.74 83.82) (xy 78.74 81.28)
+			(xy 68.58 83.82) (xy 68.58 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5666,7 +5474,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 60.96) (xy 54.61 60.96)
+			(xy 43.18 60.96) (xy 58.42 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5676,7 +5484,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 67.31) (xy 116.84 67.31)
+			(xy 104.14 67.31) (xy 106.68 67.31)
 		)
 		(stroke
 			(width 0)
@@ -5686,7 +5494,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 67.31) (xy 114.3 68.58)
+			(xy 104.14 67.31) (xy 104.14 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5776,7 +5584,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 67.31) (xy 127 67.31)
+			(xy 114.3 67.31) (xy 116.84 67.31)
 		)
 		(stroke
 			(width 0)
@@ -5826,7 +5634,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 62.23) (xy 134.62 48.26)
+			(xy 124.46 62.23) (xy 124.46 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5866,7 +5674,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 82.55) (xy 134.62 88.9)
+			(xy 124.46 82.55) (xy 124.46 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5916,7 +5724,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 60.96) (xy 106.68 60.96)
+			(xy 93.98 60.96) (xy 96.52 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5956,16 +5764,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 60.96) (xy 93.98 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c6eb5ae-067c-4427-92d7-c1e17f795d34")
-	)
-	(wire
-		(pts
 			(xy 111.76 154.94) (xy 121.92 154.94)
 		)
 		(stroke
@@ -5976,7 +5774,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 50.8) (xy 93.98 48.26)
+			(xy 83.82 50.8) (xy 83.82 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6086,7 +5884,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 91.44) (xy 78.74 93.98)
+			(xy 68.58 91.44) (xy 68.58 93.98)
 		)
 		(stroke
 			(width 0)
@@ -6156,7 +5954,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 66.04) (xy 114.3 67.31)
+			(xy 104.14 66.04) (xy 104.14 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6203,6 +6001,16 @@
 			(type default)
 		)
 		(uuid "bb0a4ba9-e998-4966-95af-18338a054644")
+	)
+	(wire
+		(pts
+			(xy 66.04 60.96) (xy 68.58 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb9c85aa-b188-4547-a6ca-c93dfa1cc972")
 	)
 	(wire
 		(pts
@@ -6276,7 +6084,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 60.96) (xy 93.98 76.2)
+			(xy 83.82 60.96) (xy 83.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -6296,17 +6104,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 91.44) (xy 68.58 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c77a47b2-750b-49c0-a231-9f51e3adcc70")
-	)
-	(wire
-		(pts
-			(xy 137.16 82.55) (xy 134.62 82.55)
+			(xy 127 82.55) (xy 124.46 82.55)
 		)
 		(stroke
 			(width 0)
@@ -6426,7 +6224,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 48.26) (xy 114.3 48.26)
+			(xy 124.46 48.26) (xy 104.14 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6476,7 +6274,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 86.36) (xy 93.98 88.9)
+			(xy 83.82 86.36) (xy 83.82 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6506,7 +6304,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 48.26) (xy 114.3 48.26)
+			(xy 83.82 48.26) (xy 104.14 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6546,6 +6344,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 81.28) (xy 68.58 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6dd6ab7-fc35-4f1d-8a36-6f7f74536831")
+	)
+	(wire
+		(pts
 			(xy 90.17 147.32) (xy 97.79 147.32)
 		)
 		(stroke
@@ -6553,16 +6361,6 @@
 			(type default)
 		)
 		(uuid "fac17865-6ad7-4fd3-9da6-ebe90c9f8ce2")
-	)
-	(wire
-		(pts
-			(xy 68.58 81.28) (xy 78.74 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fba60380-329f-4094-8fd1-90cfd5cd2e9d")
 	)
 	(wire
 		(pts
@@ -7227,7 +7025,7 @@
 		)
 	)
 	(label "Relay-"
-		(at 137.16 82.55 0)
+		(at 127 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7477,7 +7275,7 @@
 		(uuid "a3afbb96-fc02-475f-badf-eaf4f37d85ee")
 	)
 	(label "Relay+"
-		(at 137.16 78.74 0)
+		(at 127 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7608,7 +7406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "008f1251-ab26-4c5e-8726-6ebe75ba4ec1")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR026"
 			(at 142.24 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7668,7 +7466,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR028")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -7686,7 +7484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0179c8c6-e8e6-4e01-a620-c7293c51f56b")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR06"
 			(at 39.37 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -7746,7 +7544,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR010")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7764,7 +7562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01f419fa-fd12-409a-a7e2-79c8acfd0271")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR038"
 			(at 217.17 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7824,7 +7622,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR047")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -7841,7 +7639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0203224a-1cea-4106-9962-68e05f6fa268")
-		(property "Reference" "C4"
+		(property "Reference" "C6"
 			(at 59.69 30.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7863,7 +7661,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
+		(property "Footprint" "Capacitor_SMD:C_Elec_4x5.4"
 			(at 55.88 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7896,7 +7694,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C130375"
+		(property "LCSC" "C3357"
 			(at 55.88 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7927,7 +7725,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C4")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -7935,7 +7733,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 68.58 60.96 0)
+		(at 72.39 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7946,7 +7744,7 @@
 		(fields_autoplaced yes)
 		(uuid "047f1262-ea92-4358-9e3a-894077cdd34a")
 		(property "Reference" "D6"
-			(at 68.58 54.61 0)
+			(at 72.39 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7956,7 +7754,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 68.58 57.15 0)
+			(at 72.39 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7965,8 +7763,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 68.58 60.96 0)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7977,7 +7775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 60.96 0)
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7988,7 +7786,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 68.58 60.96 0)
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7999,7 +7797,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 68.58 60.96 0)
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8010,7 +7808,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 68.58 60.96 0)
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8020,8 +7818,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C412437"
-			(at 68.58 60.96 0)
+		(property "LCSC" "C81598"
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8032,7 +7830,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 68.58 60.96 0)
+			(at 72.39 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8069,7 +7867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0676d047-8d3e-42eb-97bb-57a24f9d79e3")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 73.66 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8129,7 +7927,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8137,7 +7935,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 58.42 60.96 90)
+		(at 62.23 60.96 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8148,7 +7946,7 @@
 		(fields_autoplaced yes)
 		(uuid "07136b1a-133a-4eba-ab4b-05eaf69150f1")
 		(property "Reference" "R2"
-			(at 58.42 54.61 90)
+			(at 62.23 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8158,7 +7956,7 @@
 			)
 		)
 		(property "Value" "22k"
-			(at 58.42 57.15 90)
+			(at 62.23 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8168,7 +7966,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 58.42 62.738 90)
+			(at 62.23 62.738 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8179,7 +7977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 60.96 0)
+			(at 62.23 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8190,7 +7988,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 58.42 60.96 0)
+			(at 62.23 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8200,8 +7998,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
-			(at 58.42 60.96 90)
+		(property "LCSC" "C31850"
+			(at 62.23 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8212,7 +8010,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 58.42 60.96 90)
+			(at 62.23 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8239,7 +8037,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 114.3 72.39 0)
+		(at 104.14 72.39 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8249,8 +8047,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "089e7731-2a4e-4bd4-aebc-790bc018cd98")
-		(property "Reference" "R10"
-			(at 111.76 71.1199 0)
+		(property "Reference" "R7"
+			(at 101.6 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8261,7 +8059,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 111.76 73.6599 0)
+			(at 101.6 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8272,7 +8070,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 112.522 72.39 90)
+			(at 102.362 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8283,7 +8081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 72.39 0)
+			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8294,7 +8092,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 114.3 72.39 0)
+			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8305,7 +8103,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 114.3 72.39 0)
+			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8316,7 +8114,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 114.3 72.39 0)
+			(at 104.14 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8335,7 +8133,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R10")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -8353,7 +8151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09787dc7-d0d2-4447-8c26-f0c4a68ad77a")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR031"
 			(at 201.93 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8413,7 +8211,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR050")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -8453,7 +8251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 55.88 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8508,7 +8306,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C412437"
+		(property "LCSC" "C81598"
 			(at 55.88 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +8356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "146fb4d0-a759-4113-abf3-a73447ccdbd7")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR043"
 			(at 247.65 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8618,7 +8416,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR09")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8636,7 +8434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1786afec-e392-4843-b5b1-af3568e5c432")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR033"
 			(at 204.47 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8696,7 +8494,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR036")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -8713,7 +8511,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17de10e4-75a5-4e6b-ab73-42a69eb32ac4")
-		(property "Reference" "R16"
+		(property "Reference" "R14"
 			(at 189.23 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8799,7 +8597,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R16")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -8817,7 +8615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18f550a5-a943-46cd-a0c7-0dae9122a468")
-		(property "Reference" "D5"
+		(property "Reference" "D7"
 			(at 82.55 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8923,7 +8721,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D5")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -8941,7 +8739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "194930a2-5a3f-44cf-8d13-a1437a1fd020")
-		(property "Reference" "C5"
+		(property "Reference" "C7"
 			(at 66.0463 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9025,7 +8823,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C5")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9043,7 +8841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19c863dc-6916-4ff2-9607-45c1989b375e")
-		(property "Reference" "C10"
+		(property "Reference" "C5"
 			(at 48.26 120.6435 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9065,7 +8863,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9098,7 +8896,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C577345"
+		(property "LCSC" "C1651"
 			(at 45.72 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -9129,7 +8927,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C10")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9137,7 +8935,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 93.98 0)
+		(at 68.58 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9147,8 +8945,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a77f82a-0277-4ecb-ac05-815e9edf887f")
-		(property "Reference" "#PWR017"
-			(at 78.74 100.33 0)
+		(property "Reference" "#PWR012"
+			(at 68.58 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9159,7 +8957,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 99.06 0)
+			(at 68.58 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9169,7 +8967,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 93.98 0)
+			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9180,7 +8978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 93.98 0)
+			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9191,7 +8989,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 93.98 0)
+			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9207,7 +9005,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR017")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9315,7 +9113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cb3bfa0-9d9d-456c-ac7a-398c578d0312")
-		(property "Reference" "R11"
+		(property "Reference" "R9"
 			(at 124.46 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9401,7 +9199,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R11")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9419,7 +9217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22856b5b-c987-42fa-8fbf-693c3c3b8392")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR051"
 			(at 280.67 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -9479,7 +9277,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR043")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -9587,7 +9385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "289a868d-d752-4ac4-a6c5-d6f3daaf302a")
-		(property "Reference" "D7"
+		(property "Reference" "D8"
 			(at 173.99 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9693,7 +9491,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D7")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -9710,7 +9508,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "290474ff-a34d-49b2-8ef1-35ff454d4435")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 66.675 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9783,7 +9581,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -9801,7 +9599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a7ae235-03e2-4ba9-8309-8ba4e20d698f")
-		(property "Reference" "R18"
+		(property "Reference" "R13"
 			(at 139.7 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9887,7 +9685,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R18")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9996,7 +9794,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31102b91-3f09-4f78-9a95-265bd3217db9")
-		(property "Reference" "C9"
+		(property "Reference" "C11"
 			(at 151.1237 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10080,7 +9878,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -10097,7 +9895,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3676601a-a72a-4ad0-9cbf-afc42f11738b")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR036"
 			(at 213.36 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10157,7 +9955,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR041")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -10176,7 +9974,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36a4e9b5-8533-48a5-a70e-ab2e1b0986b6")
-		(property "Reference" "C8"
+		(property "Reference" "C10"
 			(at 123.1837 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10260,7 +10058,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C8")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10277,7 +10075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39dfdb90-7944-4e05-be9d-fbd4af6ceb25")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR010"
 			(at 55.88 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10337,7 +10135,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR013")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -10354,7 +10152,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "3b0fc891-b311-4d3a-8ccf-0e2f60ada106")
-		(property "Reference" "J12"
+		(property "Reference" "J7"
 			(at 99.695 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10427,7 +10225,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J12")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -10466,7 +10264,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_901-143_Horizontal"
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10535,7 +10333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4390a88c-c7b6-492e-90e3-8e667ff8b347")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 31.75 106.6735 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10590,7 +10388,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C14663"
 			(at 29.21 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10621,7 +10419,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C3")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -10640,7 +10438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43d3dc15-daf4-441a-9580-f1d3ab832851")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR024"
 			(at 133.35 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10700,7 +10498,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR026")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -10808,7 +10606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44db6cf1-6699-4d6d-a47c-ecd9b9064968")
-		(property "Reference" "C13"
+		(property "Reference" "C12"
 			(at 195.58 23.5838 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10830,7 +10628,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_Elec_4x5.4"
 			(at 193.04 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10863,6 +10661,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3357"
+			(at 193.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "09caf72d-a551-4823-a28c-b563b4918081")
 		)
@@ -10872,7 +10681,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C13")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -10980,7 +10789,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "46bf8984-2075-41ae-97b4-3b6a5ffaa839")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 235.585 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11116,7 +10925,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -11124,7 +10933,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 93.98 54.61 0)
+		(at 83.82 54.61 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11134,8 +10943,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "494e3356-8124-487d-b0f0-3b84b4d748cb")
-		(property "Reference" "R6"
-			(at 91.44 53.3399 0)
+		(property "Reference" "R5"
+			(at 81.28 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11146,7 +10955,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 91.44 55.8799 0)
+			(at 81.28 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11157,7 +10966,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 92.202 54.61 90)
+			(at 82.042 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11168,7 +10977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 54.61 0)
+			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11179,7 +10988,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 93.98 54.61 0)
+			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11190,7 +10999,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 93.98 54.61 0)
+			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11010,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 93.98 54.61 0)
+			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11220,7 +11029,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -11239,7 +11048,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b4c304f-821d-49af-8751-1b00d56c8534")
-		(property "Reference" "C2"
+		(property "Reference" "C4"
 			(at 40.64 85.0835 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11325,7 +11134,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C2")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -11342,7 +11151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c54cdf2-c1e0-46d5-b813-a6b3e5fbda23")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR052"
 			(at 280.67 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11402,7 +11211,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR042")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -11420,7 +11229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53087e88-733d-4d4a-b914-b353597511f8")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 31.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11480,7 +11289,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -11499,7 +11308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "555c9286-5721-421a-bd73-cc45d8bdfc29")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR011"
 			(at 55.88 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -11559,7 +11368,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR031")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -11567,7 +11376,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3906")
-		(at 132.08 67.31 0)
+		(at 121.92 67.31 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11577,8 +11386,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56847295-000e-4b1e-b197-b9fffa77117d")
-		(property "Reference" "Q4"
-			(at 137.16 68.5801 0)
+		(property "Reference" "Q3"
+			(at 127 68.5801 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11589,7 +11398,7 @@
 			)
 		)
 		(property "Value" "MMBT3906"
-			(at 137.16 66.0401 0)
+			(at 127 66.0401 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11600,7 +11409,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 137.16 65.405 0)
+			(at 127 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11613,7 +11422,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3906-d.pdf"
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11625,7 +11434,7 @@
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11636,7 +11445,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11647,7 +11456,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11658,7 +11467,7 @@
 			)
 		)
 		(property "LCSC" "C7420354"
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11669,7 +11478,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 132.08 67.31 0)
+			(at 121.92 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11691,7 +11500,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "Q4")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -11699,7 +11508,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 78.74 87.63 180)
+		(at 68.58 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11708,8 +11517,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56b887c4-ad4e-414b-bdb6-e94c6926e5e7")
-		(property "Reference" "R3"
-			(at 81.28 86.3599 0)
+		(property "Reference" "R4"
+			(at 71.12 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11720,7 +11529,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 81.28 88.8999 0)
+			(at 71.12 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11731,7 +11540,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 80.518 87.63 90)
+			(at 70.358 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11742,7 +11551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 87.63 0)
+			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11753,7 +11562,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 78.74 87.63 0)
+			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11764,7 +11573,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 78.74 87.63 0)
+			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11775,7 +11584,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 78.74 87.63 0)
+			(at 68.58 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11794,7 +11603,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -11812,7 +11621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59699c71-d90c-457f-9202-47dbe7dfed0d")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR048"
 			(at 280.67 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11872,7 +11681,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR037")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -11890,7 +11699,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "59a7f26c-36c3-46b0-bef5-5bb61e914a2b")
-		(property "Reference" "J9"
+		(property "Reference" "J8"
 			(at 203.2 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11987,7 +11796,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J9")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -12006,7 +11815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59b34d00-646c-45c2-be34-cd952cd7e0b1")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR02"
 			(at 29.21 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12066,7 +11875,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR011")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -12085,7 +11894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59c2c66b-9cba-4cb6-a08d-b6556022f74f")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR025"
 			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -12145,7 +11954,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR027")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -12163,7 +11972,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5bca451f-ad64-463b-a1a7-9aef88a06781")
-		(property "Reference" "R13"
+		(property "Reference" "R10"
 			(at 130.81 164.338 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12249,7 +12058,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R13")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12267,7 +12076,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63f20859-d60d-4e41-a23f-8c91e7a05bf0")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR019"
 			(at 106.68 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12327,7 +12136,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR053")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -12344,7 +12153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "662cae47-d353-4fa3-b5da-f7206264c4fd")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR032"
 			(at 201.93 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12404,7 +12213,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR051")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -12412,7 +12221,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 78.74 0)
+		(at 104.14 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12422,8 +12231,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68cf1a84-b790-4217-82df-627634863921")
-		(property "Reference" "#PWR024"
-			(at 114.3 85.09 0)
+		(property "Reference" "#PWR018"
+			(at 104.14 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12434,7 +12243,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 83.82 0)
+			(at 104.14 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12444,7 +12253,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 78.74 0)
+			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +12264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 78.74 0)
+			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +12275,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 78.74 0)
+			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12482,7 +12291,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR024")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -12501,7 +12310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d75bd39-50a5-4783-b4d9-5b4c914db285")
-		(property "Reference" "Q3"
+		(property "Reference" "Q4"
 			(at 130.81 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12615,7 +12424,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "Q3")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -12633,7 +12442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73122fa0-659f-4cb7-af71-e3ad01e3ea3d")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR03"
 			(at 31.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12693,7 +12502,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR02")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -12711,7 +12520,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "73a59c40-cc97-43c7-aea1-f328c103d062")
-		(property "Reference" "J7"
+		(property "Reference" "J12"
 			(at 267.335 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12799,7 +12608,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J7")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -12817,7 +12626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73a801da-d28c-4528-9933-7f5d1f2d0201")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR029"
 			(at 193.04 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12877,7 +12686,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR048")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -12976,7 +12785,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 134.62 88.9 0)
+		(at 124.46 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12986,8 +12795,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d4a6d66-e63e-4097-84c2-bf540deac491")
-		(property "Reference" "#PWR029"
-			(at 134.62 95.25 0)
+		(property "Reference" "#PWR022"
+			(at 124.46 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12998,7 +12807,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 93.98 0)
+			(at 124.46 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13008,7 +12817,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 88.9 0)
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13019,7 +12828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 88.9 0)
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13030,7 +12839,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 88.9 0)
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13046,7 +12855,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR029")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -13063,7 +12872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82c8253c-b2b3-4d7c-88df-3c92727dba0d")
-		(property "Reference" "R17"
+		(property "Reference" "R15"
 			(at 194.31 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13116,7 +12925,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "LCSC" "C21190"
 			(at 194.31 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -13147,7 +12956,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R17")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -13155,7 +12964,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 114.3 48.26 0)
+		(at 104.14 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13165,8 +12974,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86ae2151-1aed-4090-9a44-07b669795b4f")
-		(property "Reference" "#PWR023"
-			(at 114.3 52.07 0)
+		(property "Reference" "#PWR017"
+			(at 104.14 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13177,7 +12986,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 114.3 43.18 0)
+			(at 104.14 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13187,7 +12996,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 48.26 0)
+			(at 104.14 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13198,7 +13007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 48.26 0)
+			(at 104.14 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13209,7 +13018,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 114.3 48.26 0)
+			(at 104.14 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13225,7 +13034,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR023")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -13243,7 +13052,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8707a8f1-c883-4155-b933-3a6137374c00")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR014"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13303,7 +13112,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR016")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13311,7 +13120,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 100.33 60.96 90)
+		(at 90.17 60.96 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13321,8 +13130,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "870bdf3d-afc8-4c29-9db2-f270fa72f9e8")
-		(property "Reference" "R8"
-			(at 100.33 54.61 90)
+		(property "Reference" "R6"
+			(at 90.17 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13332,7 +13141,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 100.33 57.15 90)
+			(at 90.17 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13342,7 +13151,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 100.33 62.738 90)
+			(at 90.17 62.738 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13353,7 +13162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 60.96 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13364,7 +13173,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 100.33 60.96 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13374,8 +13183,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
-			(at 100.33 60.96 90)
+		(property "LCSC" "C21190"
+			(at 90.17 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13386,7 +13195,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 100.33 60.96 90)
+			(at 90.17 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13405,7 +13214,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -13424,7 +13233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "884c0740-9fa0-4a9a-946c-843006640d20")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR040"
 			(at 232.41 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13484,7 +13293,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR05")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -13503,7 +13312,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "890ba6d6-6aa6-4a4f-a194-9c18f83bf336")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 121.92 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13563,7 +13372,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -13582,7 +13391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ecd1b28-650f-4eda-bd27-ac6e84f2a876")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR046"
 			(at 270.51 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13451,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR033")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -13659,7 +13468,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "9063eef3-d0be-444e-bc02-bf0801a25522")
-		(property "Reference" "J11"
+		(property "Reference" "J6"
 			(at 81.915 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13732,7 +13541,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J11")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -13750,7 +13559,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9429ae59-239c-4cd9-969c-3a240aa5c904")
-		(property "Reference" "J8"
+		(property "Reference" "J9"
 			(at 236.22 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13832,7 +13641,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J8")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -13850,7 +13659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "985cf39b-2ed1-4a48-9415-598cb082af6c")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR016"
 			(at 88.9 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13910,7 +13719,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR052")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -14121,7 +13930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c409c6c-06d4-4f62-8c28-db160333994d")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR049"
 			(at 280.67 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14181,7 +13990,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR038")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -14199,7 +14008,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d92c8a7-f65b-4d74-83da-ce17a5bc094d")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 62.23 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14252,7 +14061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "LCSC" "C21190"
 			(at 62.23 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -14283,7 +14092,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -14445,7 +14254,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C14663"
 			(at 201.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -14493,7 +14302,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "a0dc1200-e9a4-489d-9b7b-491ae71779cb")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 27.305 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14566,7 +14375,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -14584,7 +14393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a39089e4-d9c6-4961-888f-80112d8ebd9a")
-		(property "Reference" "R14"
+		(property "Reference" "R11"
 			(at 134.62 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14668,7 +14477,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R14")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -14687,7 +14496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a47ca4af-e9ad-4a3f-bb59-b0b1a2cf994d")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR01"
 			(at 19.05 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14747,7 +14556,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR032")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -14785,7 +14594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14840,7 +14649,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C412437"
+		(property "LCSC" "C81598"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14979,7 +14788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b33ef45e-16dd-4975-9ac6-0a778fb298f6")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR037"
 			(at 217.17 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15039,7 +14848,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR046")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -15058,7 +14867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b36df60c-4c4a-4e98-91d3-4295b2bf0878")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR041"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15118,7 +14927,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR06")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -15158,7 +14967,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_901-143_Horizontal"
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
 			(at 39.37 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -15229,7 +15038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b479f93f-15dc-48db-9e1b-c04a4995d59f")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR045"
 			(at 262.89 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15289,7 +15098,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR021")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -15307,7 +15116,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b6fb6da2-b6dd-479d-8f34-09abf352bd84")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 27.305 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15380,7 +15189,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -15397,7 +15206,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7a349f7-c8c9-4b16-b4ee-6480db85bb4e")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR030"
 			(at 193.04 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15457,7 +15266,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR049")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -15475,7 +15284,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9372a50-5f37-4540-a104-082c6f99de84")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR023"
 			(at 127 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -15535,7 +15344,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR025")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -15553,7 +15362,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b97b2eea-eadc-4be7-bbe8-dec220fda91a")
-		(property "Reference" "J5"
+		(property "Reference" "J10"
 			(at 267.335 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15632,7 +15441,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J5")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -15650,7 +15459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba1673bc-93c1-4cf8-8a24-f5dc5ebd1ab1")
-		(property "Reference" "C12"
+		(property "Reference" "C1"
 			(at 21.59 106.1338 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15672,7 +15481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 19.05 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15705,6 +15514,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C37308"
+			(at 19.05 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9181219b-d2c0-42b5-a716-6bb84cb799ac")
 		)
@@ -15714,7 +15534,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C12")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -15732,7 +15552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bab8f1f8-1f9e-4284-b17f-446c4ec9b3f3")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR028"
 			(at 189.23 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -15792,7 +15612,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR044")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -15810,7 +15630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bccacc0f-eb1b-4e69-b591-86601dc06981")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR035"
 			(at 210.82 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15870,7 +15690,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR040")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -15966,7 +15786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4371c9c-5f4d-4497-8371-d30356369393")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 31.75 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16026,7 +15846,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR03")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -16044,7 +15864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4a3afdd-aab7-4fd5-8cbc-fb39f7bfe60e")
-		(property "Reference" "C11"
+		(property "Reference" "C13"
 			(at 194.3163 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16128,7 +15948,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C11")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -16147,7 +15967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6179d3d-f056-44cf-89a9-87b72acd5d49")
-		(property "Reference" "R15"
+		(property "Reference" "R12"
 			(at 139.7 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16231,7 +16051,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R15")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -16249,7 +16069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c776574c-e33c-40f6-9519-bf465a598ee4")
-		(property "Reference" "C1"
+		(property "Reference" "C3"
 			(at 40.64 64.7635 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16335,7 +16155,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -16353,7 +16173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c804a012-2c98-475a-b2f7-7cb3acdbf725")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR027"
 			(at 186.69 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16413,7 +16233,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR030")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -16430,7 +16250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c88e4085-ada4-43cc-8d3e-cc49ad9952f6")
-		(property "Reference" "R19"
+		(property "Reference" "R1"
 			(at 41.91 107.188 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16485,7 +16305,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" "C21190"
 			(at 39.37 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16516,7 +16336,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R19")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -16533,7 +16353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f7712a-7015-45ce-9af1-faea825d282d")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR050"
 			(at 280.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16593,7 +16413,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR039")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -16610,7 +16430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca371529-6318-40e5-adcb-97a6186757e3")
-		(property "Reference" "D8"
+		(property "Reference" "D5"
 			(at 58.42 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16632,7 +16452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 55.88 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -16687,7 +16507,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C412437"
+		(property "LCSC" "C81598"
 			(at 55.88 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -16718,7 +16538,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D8")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -16737,7 +16557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd6d971a-b54e-4a05-8844-aff2ecf31af8")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR047"
 			(at 278.13 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16797,7 +16617,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR035")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -16816,7 +16636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0cc08a0-fb07-4bfe-83c8-727faddb8bd6")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR039"
 			(at 224.79 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16876,7 +16696,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR01")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -17018,7 +16838,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d8923e12-0bc7-4d6a-a1d6-c0cf4968e4b5")
-		(property "Reference" "J10"
+		(property "Reference" "J1"
 			(at 26.67 95.8849 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17093,112 +16913,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 68.58 87.63 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "da5060af-c1e9-456c-b388-5b3611c05ee8")
-		(property "Reference" "D4"
-			(at 71.12 86.3599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "5V1"
-			(at 71.12 88.8999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 68.58 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 68.58 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C173407"
-			(at 68.58 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 68.58 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84296ed0-4be9-4e61-94d8-8eddf1dd82e0")
-		)
-		(pin "2"
-			(uuid "89f16af3-6e40-443f-88b5-3f494c6a5d68")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D4")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -17385,7 +17100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e16366a5-9bd9-4c6c-b7c1-a1ce5526a55f")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR09"
 			(at 55.88 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -17445,7 +17160,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR012")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -17453,7 +17168,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 88.9 0)
+		(at 83.82 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17463,8 +17178,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e58b6229-f69b-4304-b77f-a25386106370")
-		(property "Reference" "#PWR019"
-			(at 93.98 95.25 0)
+		(property "Reference" "#PWR015"
+			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17475,7 +17190,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 93.98 0)
+			(at 83.82 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17485,7 +17200,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 88.9 0)
+			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17496,7 +17211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 88.9 0)
+			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17507,7 +17222,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 88.9 0)
+			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17523,7 +17238,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR019")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -17542,7 +17257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6601e68-8d9f-4929-a906-8e7d37774417")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 109.22 157.4735 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17628,7 +17343,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C6")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -17646,7 +17361,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7056453-ddcb-4793-b1da-9e45a6fc2c78")
-		(property "Reference" "J6"
+		(property "Reference" "J11"
 			(at 267.335 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17719,7 +17434,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J6")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -17853,7 +17568,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eae3b88f-2979-4254-88dc-0bd75b6dd6da")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR044"
 			(at 255.27 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17913,7 +17628,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR018")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -17921,7 +17636,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3906")
-		(at 111.76 60.96 0)
+		(at 101.6 60.96 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -17932,7 +17647,7 @@
 		(dnp no)
 		(uuid "ed62495e-c010-4e44-9441-0020f424d45e")
 		(property "Reference" "Q2"
-			(at 116.84 62.2301 0)
+			(at 106.68 62.2301 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17943,7 +17658,7 @@
 			)
 		)
 		(property "Value" "MMBT3906"
-			(at 116.84 59.6901 0)
+			(at 106.68 59.6901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17954,7 +17669,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 116.84 59.055 0)
+			(at 106.68 59.055 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17967,7 +17682,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3906-d.pdf"
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17979,7 +17694,7 @@
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17990,7 +17705,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18001,7 +17716,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18012,7 +17727,7 @@
 			)
 		)
 		(property "LCSC" "C7420354"
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18023,7 +17738,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 111.76 60.96 0)
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18064,7 +17779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f24f366d-e058-417e-a8b1-6196cf481464")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 119.38 157.4735 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18150,7 +17865,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -18168,7 +17883,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3067f1c-8c14-4e8e-a5ce-fa2d5c0cd412")
-		(property "Reference" "D9"
+		(property "Reference" "D4"
 			(at 58.42 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18190,7 +17905,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 55.88 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -18245,7 +17960,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C412437"
+		(property "LCSC" "C81598"
 			(at 55.88 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -18276,7 +17991,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D9")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -18294,7 +18009,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f398f529-3555-4676-99a7-6a637d93b563")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 27.305 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18367,85 +18082,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8cdaa24-e967-43de-840b-d27fe677532c")
-		(property "Reference" "#PWR014"
-			(at 68.58 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24bdc349-38a9-4a3c-8a0d-dfc8c5c6a9af")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR014")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -18453,7 +18090,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
-		(at 91.44 81.28 0)
+		(at 81.28 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18464,7 +18101,7 @@
 		(fields_autoplaced yes)
 		(uuid "fae30863-0d89-4653-aec0-c68259fab2fb")
 		(property "Reference" "Q1"
-			(at 96.52 80.0099 0)
+			(at 86.36 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18475,7 +18112,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 96.52 82.5499 0)
+			(at 86.36 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18486,7 +18123,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 96.52 83.185 0)
+			(at 86.36 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18499,7 +18136,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18511,7 +18148,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18522,7 +18159,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18533,7 +18170,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18544,7 +18181,7 @@
 			)
 		)
 		(property "LCSC" "C20526"
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18555,7 +18192,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 91.44 81.28 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18585,7 +18222,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 120.65 67.31 90)
+		(at 110.49 67.31 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18595,8 +18232,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb386259-6e45-41a0-b120-821c496116f9")
-		(property "Reference" "R12"
-			(at 120.65 73.66 90)
+		(property "Reference" "R8"
+			(at 110.49 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18606,7 +18243,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 120.65 71.12 90)
+			(at 110.49 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18616,7 +18253,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 120.65 65.532 90)
+			(at 110.49 65.532 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18627,7 +18264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 67.31 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18638,7 +18275,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 120.65 67.31 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18648,8 +18285,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
-			(at 120.65 67.31 90)
+		(property "LCSC" "C21190"
+			(at 110.49 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18660,7 +18297,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 120.65 67.31 90)
+			(at 110.49 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18679,7 +18316,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "R12")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18696,7 +18333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc751b13-1083-43d3-ad0c-0f87ded8ea53")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR042"
 			(at 247.65 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18756,7 +18393,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR045")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
