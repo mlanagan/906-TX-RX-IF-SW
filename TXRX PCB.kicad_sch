@@ -753,392 +753,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x07_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x07_Pin"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x07, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x07_Pin_1_1"
-				(rectangle
-					(start 0.8636 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 7.62) (xy 0.8636 7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 7.62 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_02x05_Odd_Even"
 			(pin_names
 				(offset 1.016)
@@ -3533,156 +3147,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPST_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPST_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_BJT:2SC1945"
 			(pin_names
 				(offset 0)
@@ -5005,8 +4469,20 @@
 		(uuid "0613f3e0-6407-4f8a-b991-5a0225f6ebed")
 	)
 	(no_connect
+		(at 219.71 33.02)
+		(uuid "30be5aee-abd0-4055-9dd2-556772cb1f57")
+	)
+	(no_connect
 		(at 90.17 152.4)
 		(uuid "31a8ebf5-9094-4bee-9c60-92c3d3b61fd7")
+	)
+	(no_connect
+		(at 219.71 40.64)
+		(uuid "32745ac7-acc7-42d1-b21d-240a3b78dda9")
+	)
+	(no_connect
+		(at 219.71 38.1)
+		(uuid "3837949b-e0e1-4490-b8db-6bb661a50ce1")
 	)
 	(no_connect
 		(at 74.93 152.4)
@@ -5029,6 +4505,10 @@
 		(uuid "a304ef5c-374a-4cbc-977f-39a8331c8cab")
 	)
 	(no_connect
+		(at 219.71 35.56)
+		(uuid "a7b93108-8177-4b98-af35-5a6cf16dfc60")
+	)
+	(no_connect
 		(at 209.55 67.31)
 		(uuid "bbdd710f-810f-4cc9-9fcb-f1f14ec3d295")
 	)
@@ -5039,6 +4519,10 @@
 	(no_connect
 		(at 196.85 67.31)
 		(uuid "c76a28c1-e828-4142-9d7e-c0953965023c")
+	)
+	(no_connect
+		(at 219.71 30.48)
+		(uuid "dad1438c-a5bb-40cf-b47e-a0ca60a4507b")
 	)
 	(no_connect
 		(at 166.37 152.4)
@@ -5111,16 +4595,6 @@
 			(type default)
 		)
 		(uuid "0a7e6a0f-a1c1-41e5-a7ed-5560da6bbd9c")
-	)
-	(wire
-		(pts
-			(xy 71.12 30.48) (xy 73.66 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "111dcaa9-f599-4ed8-a620-a71250eba757")
 	)
 	(wire
 		(pts
@@ -5302,16 +4776,6 @@
 		)
 		(uuid "29adbda7-5e36-466e-a8e0-437a69f81c57")
 	)
-	(wire
-		(pts
-			(xy 73.66 25.4) (xy 73.66 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2adf0c59-f790-4871-8dd0-17770060a1a4")
-	)
 	(polyline
 		(pts
 			(xy 44.45 85.09) (xy 45.72 83.82)
@@ -5361,16 +4825,6 @@
 			(type default)
 		)
 		(uuid "343a8a83-a43a-4a3e-9700-cba3ba25cf7c")
-	)
-	(wire
-		(pts
-			(xy 196.85 57.15) (xy 189.23 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "384b3652-5399-4fe5-b25d-b8ded6813ffe")
 	)
 	(wire
 		(pts
@@ -5471,16 +4925,6 @@
 			(type default)
 		)
 		(uuid "560faaf4-41e5-499f-a856-d477f5a376bc")
-	)
-	(wire
-		(pts
-			(xy 49.53 27.94) (xy 55.88 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "582b6743-b352-4291-8cc1-ec40388cbf00")
 	)
 	(wire
 		(pts
@@ -5714,16 +5158,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 57.15) (xy 217.17 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80863751-f793-4793-ab32-35236ac08cc5")
-	)
-	(wire
-		(pts
 			(xy 55.88 101.6) (xy 55.88 104.14)
 		)
 		(stroke
@@ -5834,6 +5268,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 57.15) (xy 215.9 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9387c496-59de-4ccd-8bd9-723b7b91bd84")
+	)
+	(wire
+		(pts
 			(xy 39.37 127) (xy 45.72 127)
 		)
 		(stroke
@@ -5864,6 +5308,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 57.15) (xy 196.85 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ca74740-b197-4288-bafb-c68411208074")
+	)
+	(wire
+		(pts
 			(xy 97.79 177.8) (xy 120.65 177.8)
 		)
 		(stroke
@@ -5871,16 +5325,6 @@
 			(type default)
 		)
 		(uuid "9e205777-eaed-42e1-b330-3b181554e98f")
-	)
-	(wire
-		(pts
-			(xy 73.66 30.48) (xy 73.66 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a07df45f-3616-4ca0-a4c6-a96e3574ff5e")
 	)
 	(wire
 		(pts
@@ -6034,16 +5478,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 27.94) (xy 71.12 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb0a4ba9-e998-4966-95af-18338a054644")
-	)
-	(wire
-		(pts
 			(xy 66.04 60.96) (xy 68.58 60.96)
 		)
 		(stroke
@@ -6061,16 +5495,6 @@
 			(type default)
 		)
 		(uuid "bbb0a559-108e-4431-a62c-2ad6f7823c56")
-	)
-	(wire
-		(pts
-			(xy 271.78 68.58) (xy 280.67 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd03f89a-a484-4740-a52f-55a8438ad604")
 	)
 	(wire
 		(pts
@@ -6101,6 +5525,16 @@
 			(type default)
 		)
 		(uuid "bf5c30d3-ed3d-4011-99cb-8f28b87a7400")
+	)
+	(wire
+		(pts
+			(xy 39.37 27.94) (xy 55.88 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1341086-33c7-4877-bc8a-586ee21edb4b")
 	)
 	(wire
 		(pts
@@ -6174,16 +5608,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 66.04) (xy 280.67 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf388604-22e9-4eb7-a6b3-a973edd4bac7")
-	)
-	(wire
-		(pts
 			(xy 39.37 104.14) (xy 39.37 101.6)
 		)
 		(stroke
@@ -6221,16 +5645,6 @@
 			(type default)
 		)
 		(uuid "d9ab9f54-2929-4a3c-af9e-30fdcf19d15e")
-	)
-	(wire
-		(pts
-			(xy 209.55 59.69) (xy 217.17 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da67164a-6175-40c0-af82-be8b94822540")
 	)
 	(wire
 		(pts
@@ -6281,6 +5695,16 @@
 			(type default)
 		)
 		(uuid "e337de1c-5052-459c-a6d5-56d9340d3935")
+	)
+	(wire
+		(pts
+			(xy 189.23 59.69) (xy 196.85 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e50e3099-cd79-46f3-b57c-801beb6fae1e")
 	)
 	(wire
 		(pts
@@ -7095,24 +6519,14 @@
 		(uuid "14354346-d782-479a-a428-2f22b02a4b89")
 	)
 	(label "LE"
-		(at 196.85 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1f730023-07b8-4b3d-ba5b-7f788f622b1b")
-	)
-	(label "GP26"
-		(at 271.78 55.88 0)
+		(at 209.55 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "20b29a49-89e8-4771-80d2-9c9e7092b91a")
+		(uuid "1f730023-07b8-4b3d-ba5b-7f788f622b1b")
 	)
 	(label "Relay-"
 		(at 74.93 124.46 180)
@@ -7125,52 +6539,32 @@
 		(uuid "268a35c4-6dba-43a0-8404-f16accd4014e")
 	)
 	(label "DATA"
-		(at 209.55 62.23 0)
+		(at 196.85 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "31e5f7f8-6129-4604-ab88-d2a980b8664a")
 	)
-	(label "GP28"
-		(at 219.71 33.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ecdd0ae-843f-4a4e-ba96-9fc955ae1ce2")
-	)
-	(label "GP29"
-		(at 271.78 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3eef300f-0814-4770-8450-6f9aa2c9ee1b")
-	)
 	(label "CLK"
-		(at 196.85 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "42e1e1d6-78c7-4e18-886d-7b19843365f4")
-	)
-	(label "MUX"
 		(at 209.55 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "42e1e1d6-78c7-4e18-886d-7b19843365f4")
+	)
+	(label "MUX"
+		(at 196.85 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "48478b5c-842b-4fb6-b68e-c9553dcbaff9")
 	)
@@ -7183,16 +6577,6 @@
 			(justify left bottom)
 		)
 		(uuid "4ce84998-cff4-48db-8fe2-a1d9fc659668")
-	)
-	(label "GP26"
-		(at 219.71 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "50debe2d-1af6-492e-910d-0b9502285557")
 	)
 	(label "Ext_Key"
 		(at 219.71 43.18 180)
@@ -7234,16 +6618,6 @@
 		)
 		(uuid "6f110442-3fa2-49d3-9fd2-a61000260b6f")
 	)
-	(label "GP15"
-		(at 219.71 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "768994fa-0ac0-4f94-aa38-f0d2e7554ba1")
-	)
 	(label "GPS_TX"
 		(at 251.46 25.4 0)
 		(effects
@@ -7263,26 +6637,6 @@
 			(justify left bottom)
 		)
 		(uuid "88a0ebf3-5598-4d09-b7c4-d442b3aa846d")
-	)
-	(label "GP28"
-		(at 271.78 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d065d6e-01e9-4409-ae14-bdf7ddb719ac")
-	)
-	(label "GP27"
-		(at 271.78 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a3144c8c-6cd3-4999-a8f2-f377d81f23e7")
 	)
 	(label "GPS_RX"
 		(at 271.78 22.86 0)
@@ -7305,12 +6659,12 @@
 		(uuid "a977b608-6925-44b8-b7cd-edb29faea9b1")
 	)
 	(label "LD"
-		(at 196.85 67.31 180)
+		(at 209.55 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "abf71271-7e62-4523-bf11-a31ce757b05c")
 	)
@@ -7325,24 +6679,14 @@
 		(uuid "b1239c93-a243-440f-9974-fbc97ba41e01")
 	)
 	(label "CE"
-		(at 196.85 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b3722af1-55f7-4c1f-ad55-4f4477443244")
-	)
-	(label "GP15"
-		(at 271.78 53.34 0)
+		(at 209.55 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b5c0d57a-0390-4511-ac4b-30a7f71a1193")
+		(uuid "b3722af1-55f7-4c1f-ad55-4f4477443244")
 	)
 	(label "DATA"
 		(at 251.46 40.64 0)
@@ -7384,16 +6728,6 @@
 		)
 		(uuid "e291eafe-6251-457d-aeb1-74c8aa0e9794")
 	)
-	(label "GP27"
-		(at 219.71 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ea393ebf-8b24-43fb-b857-04c739005654")
-	)
 	(label "Relay-"
 		(at 181.61 124.46 0)
 		(effects
@@ -7403,16 +6737,6 @@
 			(justify left bottom)
 		)
 		(uuid "ef0b3544-f21a-43e9-918d-785815c2db28")
-	)
-	(label "GP29"
-		(at 219.71 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f5966775-aa58-46cf-b5a3-e1e662ef29ae")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7426,7 +6750,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "008f1251-ab26-4c5e-8726-6ebe75ba4ec1")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR024"
 			(at 142.24 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7486,7 +6810,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR026")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -7572,7 +6896,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 217.17 59.69 0)
+		(at 189.23 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7582,8 +6906,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01f419fa-fd12-409a-a7e2-79c8acfd0271")
-		(property "Reference" "#PWR038"
-			(at 217.17 66.04 0)
+		(property "Reference" "#PWR027"
+			(at 189.23 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,7 +6918,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 217.17 64.77 0)
+			(at 189.23 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7604,7 +6928,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 59.69 0)
+			(at 189.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7615,7 +6939,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 59.69 0)
+			(at 189.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +6950,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 59.69 0)
+			(at 189.23 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +6966,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR038")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7876,84 +7200,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 73.66 25.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0676d047-8d3e-42eb-97bb-57a24f9d79e3")
-		(property "Reference" "#PWR013"
-			(at 73.66 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 73.66 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 73.66 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "785e9e11-57e7-4114-bec5-e990ed038dd6")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 62.23 60.96 90)
 		(unit 1)
@@ -8171,7 +7417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09787dc7-d0d2-4447-8c26-f0c4a68ad77a")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 201.93 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8231,7 +7477,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -8376,7 +7622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "146fb4d0-a759-4113-abf3-a73447ccdbd7")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR041"
 			(at 247.65 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8436,7 +7682,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR043")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8454,7 +7700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1786afec-e392-4843-b5b1-af3568e5c432")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 204.47 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8514,7 +7760,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -9226,84 +8472,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 280.67 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "22856b5b-c987-42fa-8fbf-693c3c3b8392")
-		(property "Reference" "#PWR051"
-			(at 280.67 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 280.67 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 280.67 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 280.67 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "453517ec-7650-4eab-b2a3-843b8af41395")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 278.13 120.65 0)
 		(unit 1)
@@ -9314,7 +8482,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(fields_autoplaced yes)
-		(uuid "26677276-5ec0-42c7-be02-be17d09dc928")
+		(uuid "1eb5f45d-f7d3-4f08-832f-d8d2e41f1ce1")
 		(property "Reference" "H8"
 			(at 280.67 118.1099 0)
 			(show_name no)
@@ -9382,7 +8550,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "835d9d40-e11d-4c5d-9ced-231d73de8d08")
+			(uuid "2821f020-062c-4288-b8b8-b18ee78edffe")
 		)
 		(instances
 			(project "TXRX PCB"
@@ -9512,96 +8680,6 @@
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
 					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 66.04 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "290474ff-a34d-49b2-8ef1-35ff454d4435")
-		(property "Reference" "J5"
-			(at 66.675 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "12V_OUT"
-			(at 66.675 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 66.04 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 66.04 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 66.04 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3b33a7e0-0817-4586-8f11-a682b713433a")
-		)
-		(pin "1"
-			(uuid "7e194cb2-7770-4e61-917e-1aaa886abd91")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -9915,7 +8993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3676601a-a72a-4ad0-9cbf-afc42f11738b")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 213.36 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9975,7 +9053,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -10172,7 +9250,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "3b0fc891-b311-4d3a-8ccf-0e2f60ada106")
-		(property "Reference" "J7"
+		(property "Reference" "J6"
 			(at 99.695 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10245,7 +9323,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J7")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -10458,7 +9536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43d3dc15-daf4-441a-9580-f1d3ab832851")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR022"
 			(at 133.35 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10518,7 +9596,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR024")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -11162,7 +10240,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 280.67 68.58 0)
+		(at 278.13 123.19 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11170,9 +10249,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4c54cdf2-c1e0-46d5-b813-a6b3e5fbda23")
-		(property "Reference" "#PWR052"
-			(at 280.67 74.93 0)
+		(fields_autoplaced yes)
+		(uuid "5169a052-1b31-4d47-b74d-04de7d7a726c")
+		(property "Reference" "#PWR045"
+			(at 278.13 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11183,7 +10263,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 280.67 72.644 0)
+			(at 278.13 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11193,7 +10273,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 280.67 68.58 0)
+			(at 278.13 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11204,7 +10284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 280.67 68.58 0)
+			(at 278.13 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11215,7 +10295,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 280.67 68.58 0)
+			(at 278.13 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11226,12 +10306,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "0dd9cf62-9b73-44ea-b584-00c97eb59e22")
+			(uuid "ad66e5f9-7f71-4919-9fe6-7872d89e96ee")
 		)
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR052")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -11641,7 +10721,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59699c71-d90c-457f-9202-47dbe7dfed0d")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR046"
 			(at 280.67 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11701,7 +10781,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR048")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -11719,7 +10799,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "59a7f26c-36c3-46b0-bef5-5bb61e914a2b")
-		(property "Reference" "J8"
+		(property "Reference" "J7"
 			(at 203.2 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11816,7 +10896,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J8")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -11914,7 +10994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59c2c66b-9cba-4cb6-a08d-b6556022f74f")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR023"
 			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -11974,7 +11054,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR025")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -12096,7 +11176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63f20859-d60d-4e41-a23f-8c91e7a05bf0")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR017"
 			(at 106.68 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12156,7 +11236,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR019")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -12173,7 +11253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "662cae47-d353-4fa3-b5da-f7206264c4fd")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 201.93 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12233,7 +11313,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -12251,7 +11331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68cf1a84-b790-4217-82df-627634863921")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR016"
 			(at 104.14 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12311,7 +11391,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR018")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -12529,112 +11609,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x07_Pin")
-		(at 266.7 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "73a59c40-cc97-43c7-aea1-f328c103d062")
-		(property "Reference" "J12"
-			(at 267.335 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GPIO"
-			(at 267.335 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical"
-			(at 266.7 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
-			(at 266.7 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 266.7 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "5974e0c8-ff76-4969-87c1-8e312ad495ca")
-		)
-		(pin "7"
-			(uuid "3fa7ab8e-85b5-413c-9ae7-f77cd6567ce1")
-		)
-		(pin "2"
-			(uuid "a90e0070-f64c-40dd-875d-59efa1ad38da")
-		)
-		(pin "3"
-			(uuid "23ee36c3-6675-4538-835a-ef838fb5d05c")
-		)
-		(pin "1"
-			(uuid "5cb0a1c8-17a1-48a0-bf80-9efa2eac9231")
-		)
-		(pin "4"
-			(uuid "a2a75bbe-4c4c-49dc-baa1-3e52de0a741c")
-		)
-		(pin "6"
-			(uuid "96ed6464-3f6f-4733-b979-812f1ba2dc32")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 193.04 22.86 0)
 		(unit 1)
@@ -12646,7 +11620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73a801da-d28c-4528-9933-7f5d1f2d0201")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 193.04 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -12706,98 +11680,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 44.45 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "7bce4e8f-b97c-4310-b27d-747200122431")
-		(property "Reference" "SW1"
-			(at 44.45 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_SW"
-			(at 44.45 24.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 44.45 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 44.45 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 44.45 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "923724f6-150e-47ec-ba37-5c381ac17d7f")
-		)
-		(pin "2"
-			(uuid "eeca48dd-1c15-46b7-aeb5-a39d931d492b")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "SW1")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -12815,7 +11698,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d4a6d66-e63e-4097-84c2-bf540deac491")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR020"
 			(at 124.46 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12875,7 +11758,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR022")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -12994,7 +11877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86ae2151-1aed-4090-9a44-07b669795b4f")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR015"
 			(at 104.14 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13054,85 +11937,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 73.66 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8707a8f1-c883-4155-b933-3a6137374c00")
-		(property "Reference" "#PWR014"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 73.66 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6eb53f00-4165-409d-8fba-bca2105b0af3")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR014")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -13253,7 +12058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "884c0740-9fa0-4a9a-946c-843006640d20")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR038"
 			(at 232.41 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13313,7 +12118,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR040")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -13332,7 +12137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "890ba6d6-6aa6-4a4f-a194-9c18f83bf336")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR019"
 			(at 121.92 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13392,7 +12197,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR021")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -13411,7 +12216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ecd1b28-650f-4eda-bd27-ac6e84f2a876")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR044"
 			(at 270.51 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13471,7 +12276,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR046")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -13488,7 +12293,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "9063eef3-d0be-444e-bc02-bf0801a25522")
-		(property "Reference" "J6"
+		(property "Reference" "J5"
 			(at 81.915 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13561,7 +12366,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J6")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -13579,7 +12384,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9429ae59-239c-4cd9-969c-3a240aa5c904")
-		(property "Reference" "J9"
+		(property "Reference" "J8"
 			(at 236.22 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13661,7 +12466,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J9")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -13679,7 +12484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "985cf39b-2ed1-4a48-9415-598cb082af6c")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR014"
 			(at 88.9 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13739,7 +12544,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR016")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13758,7 +12563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "998dd49b-4fcb-49f9-b0b6-57c837a4e01e")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR018"
 			(at 111.76 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -13818,7 +12623,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR020")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -13950,7 +12755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c409c6c-06d4-4f62-8c28-db160333994d")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR047"
 			(at 280.67 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -14010,7 +12815,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR049")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -14798,7 +13603,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 217.17 57.15 0)
+		(at 189.23 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14808,8 +13613,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b33ef45e-16dd-4975-9ac6-0a778fb298f6")
-		(property "Reference" "#PWR037"
-			(at 217.17 60.96 0)
+		(property "Reference" "#PWR026"
+			(at 189.23 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14820,7 +13625,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 217.17 52.07 0)
+			(at 189.23 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14830,7 +13635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 57.15 0)
+			(at 189.23 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14841,7 +13646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 57.15 0)
+			(at 189.23 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14852,7 +13657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 217.17 57.15 0)
+			(at 189.23 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14868,7 +13673,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR037")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -14887,7 +13692,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b36df60c-4c4a-4e98-91d3-4295b2bf0878")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR039"
 			(at 240.03 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -14947,7 +13752,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR041")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -15058,7 +13863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b479f93f-15dc-48db-9e1b-c04a4995d59f")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR043"
 			(at 262.89 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -15118,7 +13923,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR045")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -15226,7 +14031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7a349f7-c8c9-4b16-b4ee-6480db85bb4e")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 193.04 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15286,7 +14091,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -15304,7 +14109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9372a50-5f37-4540-a104-082c6f99de84")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR021"
 			(at 127 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -15364,7 +14169,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR023")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -15382,7 +14187,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b97b2eea-eadc-4be7-bbe8-dec220fda91a")
-		(property "Reference" "J10"
+		(property "Reference" "J9"
 			(at 267.335 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,7 +14266,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J10")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -15562,7 +14367,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 57.15 0)
+		(at 215.9 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15572,8 +14377,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bab8f1f8-1f9e-4284-b17f-446c4ec9b3f3")
-		(property "Reference" "#PWR028"
-			(at 189.23 63.5 0)
+		(property "Reference" "#PWR036"
+			(at 215.9 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15584,7 +14389,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 62.23 0)
+			(at 215.9 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15594,7 +14399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 57.15 0)
+			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15605,7 +14410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 57.15 0)
+			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15616,7 +14421,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 57.15 0)
+			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15632,7 +14437,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR028")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -15650,7 +14455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bccacc0f-eb1b-4e69-b591-86601dc06981")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 210.82 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15710,7 +14515,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -16193,7 +14998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c804a012-2c98-475a-b2f7-7cb3acdbf725")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR025"
 			(at 186.69 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -16253,7 +15058,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR027")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -16373,7 +15178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f7712a-7015-45ce-9af1-faea825d282d")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR048"
 			(at 280.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16433,7 +15238,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR050")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -16566,85 +15371,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 278.13 123.19 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd6d971a-b54e-4a05-8844-aff2ecf31af8")
-		(property "Reference" "#PWR047"
-			(at 278.13 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 278.13 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 278.13 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 278.13 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ff01903-1799-43dc-a91f-2f7d8ec97456")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 224.79 123.19 0)
 		(mirror y)
 		(unit 1)
@@ -16656,7 +15382,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0cc08a0-fb07-4bfe-83c8-727faddb8bd6")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR037"
 			(at 224.79 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16716,7 +15442,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR039")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -17198,7 +15924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e58b6229-f69b-4304-b77f-a25386106370")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -17258,7 +15984,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -17381,7 +16107,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7056453-ddcb-4793-b1da-9e45a6fc2c78")
-		(property "Reference" "J11"
+		(property "Reference" "J10"
 			(at 267.335 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17454,7 +16180,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J11")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -17588,7 +16314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eae3b88f-2979-4254-88dc-0bd75b6dd6da")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR042"
 			(at 255.27 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17648,7 +16374,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR044")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -18353,7 +17079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc751b13-1083-43d3-ad0c-0f87ded8ea53")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR040"
 			(at 247.65 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18413,7 +17139,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR042")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -18431,7 +17157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe93a165-70bc-4f1a-b0eb-c0090fa28194")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 204.47 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -18491,7 +17217,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
