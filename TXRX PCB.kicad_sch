@@ -1665,6 +1665,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -4393,12 +4594,6 @@
 		(uuid "45f841d5-5dd4-4b55-b0f0-872a97574d06")
 	)
 	(junction
-		(at 55.88 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "467af8df-f260-4ddb-9f16-65626d17b326")
-	)
-	(junction
 		(at 146.05 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4451,6 +4646,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7a0fb68-3091-47fe-bf42-12496701c984")
+	)
+	(junction
+		(at 43.18 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f84759bf-40cf-4ff9-bc84-8dfbaf8f1086")
 	)
 	(junction
 		(at 127 125.73)
@@ -4838,16 +5039,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 30.48) (xy 88.9 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c8d4495-6cda-4be1-856d-7786fce3e94e")
-	)
-	(wire
-		(pts
 			(xy 271.78 20.32) (xy 280.67 20.32)
 		)
 		(stroke
@@ -5028,16 +5219,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 30.48) (xy 106.68 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c641a22-1513-4539-9278-fbff47fed506")
-	)
-	(wire
-		(pts
 			(xy 114.3 67.31) (xy 116.84 67.31)
 		)
 		(stroke
@@ -5145,16 +5326,6 @@
 			(type default)
 		)
 		(uuid "7cc242e4-d365-4401-8112-219c810f46c2")
-	)
-	(wire
-		(pts
-			(xy 86.36 30.48) (xy 88.9 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "800cd2c1-3557-4825-97ea-5021743ac2bb")
 	)
 	(wire
 		(pts
@@ -5338,16 +5509,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 30.48) (xy 106.68 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a228041a-da31-4ece-b8c6-598cc881d211")
-	)
-	(wire
-		(pts
 			(xy 68.58 91.44) (xy 68.58 93.98)
 		)
 		(stroke
@@ -5508,7 +5669,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 27.94) (xy 55.88 30.48)
+			(xy 43.18 27.94) (xy 43.18 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5518,23 +5679,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 35.56) (xy 55.88 38.1)
+			(xy 43.18 35.56) (xy 43.18 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bf5c30d3-ed3d-4011-99cb-8f28b87a7400")
-	)
-	(wire
-		(pts
-			(xy 39.37 27.94) (xy 55.88 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1341086-33c7-4877-bc8a-586ee21edb4b")
 	)
 	(wire
 		(pts
@@ -5695,6 +5846,16 @@
 			(type default)
 		)
 		(uuid "e337de1c-5052-459c-a6d5-56d9340d3935")
+	)
+	(wire
+		(pts
+			(xy 39.37 27.94) (xy 43.18 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e36d7eda-b725-41b9-8fe0-5e16820d69d6")
 	)
 	(wire
 		(pts
@@ -6509,7 +6670,7 @@
 		(uuid "09894a41-2d5a-401d-8468-893e30e5ecd3")
 	)
 	(label "RX_LED"
-		(at 104.14 27.94 0)
+		(at 106.68 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6609,7 +6770,7 @@
 		(uuid "67a4b6bb-4382-48fa-acb0-8ec36db77864")
 	)
 	(label "TX_LED"
-		(at 86.36 27.94 0)
+		(at 88.9 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6974,7 +7135,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 55.88 33.02 0)
+		(at 43.18 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6984,7 +7145,7 @@
 		(dnp no)
 		(uuid "0203224a-1cea-4106-9962-68e05f6fa268")
 		(property "Reference" "C6"
-			(at 59.69 30.8609 0)
+			(at 46.99 30.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6995,7 +7156,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 59.69 33.4009 0)
+			(at 46.99 33.4009 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7006,7 +7167,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_Elec_4x5.4"
-			(at 55.88 33.02 0)
+			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7017,7 +7178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 33.02 0)
+			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,7 +7189,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 55.88 33.02 0)
+			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7039,7 +7200,7 @@
 			)
 		)
 		(property "LCSC" "C3357"
-			(at 55.88 33.02 0)
+			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7050,7 +7211,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 55.88 33.02 0)
+			(at 43.18 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8573,7 +8734,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "289a868d-d752-4ac4-a6c5-d6f3daaf302a")
-		(property "Reference" "D8"
+		(property "Reference" "D10"
 			(at 173.99 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8679,7 +8840,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "D8")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -9164,7 +9325,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 38.1 0)
+		(at 43.18 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9174,7 +9335,7 @@
 		(dnp no)
 		(uuid "39dfdb90-7944-4e05-be9d-fbd4af6ceb25")
 		(property "Reference" "#PWR010"
-			(at 55.88 44.45 0)
+			(at 43.18 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,7 +9346,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 43.434 0)
+			(at 43.18 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9195,7 +9356,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 38.1 0)
+			(at 43.18 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9206,7 +9367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 38.1 0)
+			(at 43.18 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,7 +9378,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 38.1 0)
+			(at 43.18 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9234,96 +9395,6 @@
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 99.06 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3b0fc891-b311-4d3a-8ccf-0e2f60ada106")
-		(property "Reference" "J6"
-			(at 99.695 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RX_LED"
-			(at 99.695 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 99.06 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 99.06 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 99.06 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2e367dfc-ad53-4b89-9951-623f20254088")
-		)
-		(pin "1"
-			(uuid "d1918711-d8a7-4457-8db5-3f0d5ea2b912")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -9597,6 +9668,99 @@
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 88.9 27.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "43fd567a-f4f9-460f-85c4-fec0e705df29")
+		(property "Reference" "D8"
+			(at 92.71 28.2574 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TX_LED"
+			(at 92.71 30.7974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm_Clear"
+			(at 88.9 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 88.9 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb0da344-9685-44d6-90f1-489197d2f851")
+		)
+		(pin "1"
+			(uuid "372385f1-6119-4627-8135-8694ed2fdecf")
+		)
+		(instances
+			(project "TXRX PCB"
+				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -10799,7 +10963,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "59a7f26c-36c3-46b0-bef5-5bb61e914a2b")
-		(property "Reference" "J7"
+		(property "Reference" "J5"
 			(at 203.2 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10896,7 +11060,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J7")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -11166,7 +11330,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 33.02 0)
+		(at 106.68 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11177,7 +11341,7 @@
 		(fields_autoplaced yes)
 		(uuid "63f20859-d60d-4e41-a23f-8c91e7a05bf0")
 		(property "Reference" "#PWR017"
-			(at 106.68 39.37 0)
+			(at 106.68 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11188,7 +11352,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 38.1 0)
+			(at 106.68 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11198,7 +11362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 33.02 0)
+			(at 106.68 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11209,7 +11373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 33.02 0)
+			(at 106.68 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11220,7 +11384,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 33.02 0)
+			(at 106.68 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12283,96 +12447,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 81.28 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "9063eef3-d0be-444e-bc02-bf0801a25522")
-		(property "Reference" "J5"
-			(at 81.915 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TX_LED"
-			(at 81.915 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 81.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 81.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 81.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "375ab923-345e-440f-b8b4-6d5cc3521b5b")
-		)
-		(pin "1"
-			(uuid "802ce40d-8958-409d-8ee3-ec767879020c")
-		)
-		(instances
-			(project "TXRX PCB"
-				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x05_Pin")
 		(at 236.22 55.88 90)
 		(unit 1)
@@ -12384,7 +12458,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9429ae59-239c-4cd9-969c-3a240aa5c904")
-		(property "Reference" "J8"
+		(property "Reference" "J6"
 			(at 236.22 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +12540,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J8")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -12474,7 +12548,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 33.02 0)
+		(at 88.9 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12485,7 +12559,7 @@
 		(fields_autoplaced yes)
 		(uuid "985cf39b-2ed1-4a48-9415-598cb082af6c")
 		(property "Reference" "#PWR014"
-			(at 88.9 39.37 0)
+			(at 88.9 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12496,7 +12570,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 38.1 0)
+			(at 88.9 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12506,7 +12580,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 33.02 0)
+			(at 88.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12517,7 +12591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 33.02 0)
+			(at 88.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12528,7 +12602,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 33.02 0)
+			(at 88.9 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12918,6 +12992,99 @@
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 106.68 27.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "9e0852fb-cde6-4bd1-8daa-167b85611487")
+		(property "Reference" "D9"
+			(at 110.49 28.2574 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RX_LED"
+			(at 110.49 30.7974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm_Clear"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 106.68 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2c66149f-d038-46d3-9ac7-16f8c46dcdc3")
+		)
+		(pin "1"
+			(uuid "d6ac0568-3125-4d08-9bfe-57e5518a393f")
+		)
+		(instances
+			(project "TXRX PCB"
+				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -14187,7 +14354,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b97b2eea-eadc-4be7-bbe8-dec220fda91a")
-		(property "Reference" "J9"
+		(property "Reference" "J7"
 			(at 267.335 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14266,7 +14433,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J9")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -15595,7 +15762,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSB_DLY"
+		(property "Value" "SSB"
 			(at 26.67 98.4249 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15836,7 +16003,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 55.88 27.94 0)
+		(at 43.18 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15847,7 +16014,7 @@
 		(fields_autoplaced yes)
 		(uuid "e16366a5-9bd9-4c6c-b7c1-a1ce5526a55f")
 		(property "Reference" "#PWR09"
-			(at 55.88 31.75 0)
+			(at 43.18 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15858,7 +16025,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 55.88 22.86 0)
+			(at 43.18 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15868,7 +16035,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 27.94 0)
+			(at 43.18 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15879,7 +16046,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 27.94 0)
+			(at 43.18 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15890,7 +16057,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 55.88 27.94 0)
+			(at 43.18 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16107,7 +16274,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e7056453-ddcb-4793-b1da-9e45a6fc2c78")
-		(property "Reference" "J10"
+		(property "Reference" "J8"
 			(at 267.335 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16180,7 +16347,7 @@
 		(instances
 			(project "TXRX PCB"
 				(path "/7d2450c9-8884-4908-bf54-16276e44d0fc"
-					(reference "J10")
+					(reference "J8")
 					(unit 1)
 				)
 			)
